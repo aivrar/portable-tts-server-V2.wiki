@@ -2,9 +2,9 @@
 
 **A portable speech studio for Windows, powered by its own WSL2 Linux distro.** Generate speech, manage engines and voices, create subtitles, and edit audio in a desktop window. A Windows CLI and authenticated HTTP API are included.
 
-![Portable TTS Server V2 with a real Kokoro narration in the Editor](https://raw.githubusercontent.com/wiki/aivrar/portable-tts-server-V2/images/github-hero.png)
-
 **[Download the portable release](https://github.com/aivrar/portable-tts-server-V2/releases/latest)** · **[Follow the illustrated quickstart](https://github.com/aivrar/portable-tts-server-V2/wiki/Quickstart)** · **[Browse the complete manual](https://github.com/aivrar/portable-tts-server-V2/wiki/Manual-Index)**
+
+![Portable TTS Server V2 with a real Kokoro narration in the Editor](https://raw.githubusercontent.com/wiki/aivrar/portable-tts-server-V2/images/github-hero.png)
 
 ## Get running
 
