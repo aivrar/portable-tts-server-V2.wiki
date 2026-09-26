@@ -6,7 +6,7 @@ Create your first narration, then save an edited version. These images come from
 
 ## Before you begin
 
-Extract the complete portable release to a writable local folder on Windows with WSL2 enabled. Paths such as `E:\tts_server` are examples. Run **Start-TTSServer.cmd** and wait for **Connected** in the header. A source checkout alone does not contain the distro image; see [identity and requirements](https://github.com/aivrar/portable-tts-server-V2/wiki/Requirements) and [start and stop](https://github.com/aivrar/portable-tts-server-V2/wiki/Start-Stop-and-Portability).
+Extract the complete portable release to a writable local folder on Windows with WSL2 enabled. Paths such as `E:\tts_server` are examples. Run **TTSServer.exe** and wait for **Connected** in the header. A source checkout alone does not contain the distro image; see [identity and requirements](https://github.com/aivrar/portable-tts-server-V2/wiki/Requirements) and [start and stop](https://github.com/aivrar/portable-tts-server-V2/wiki/Start-Stop-and-Portability).
 
 ## 1. Check Kokoro
 
